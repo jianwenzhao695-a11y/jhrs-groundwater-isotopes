@@ -1,0 +1,11 @@
+name: jhrs-r1
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.3.5
+  - pandas=2.2.3
+  - scipy=1.17.0
+  - openpyxl=3.1
+  - gdal=3.10
+  - libgdal-netcdf
